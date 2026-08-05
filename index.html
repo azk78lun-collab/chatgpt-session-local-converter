@@ -88,6 +88,7 @@
     .reveal input { width: 15px; height: 15px; margin: 0; accent-color: var(--accent); }
     pre { max-height: 350px; overflow: auto; margin: 0; padding: 13px; background: #20201c; color: #f6f1e7; font: 11px/1.58 var(--mono); white-space: pre-wrap; overflow-wrap: anywhere; }
     footer { display: flex; justify-content: space-between; gap: 20px; margin-top: 31px; color: var(--muted); font-size: 12px; line-height: 1.55; }
+    footer a { color: var(--accent-deep); font-weight: 700; text-underline-offset: 3px; }
 
     @media (max-width: 760px) {
       main { width: min(100% - 24px, 1120px); padding-top: 30px; }
@@ -164,7 +165,7 @@
     </section>
 
     <footer>
-      <span>所有解析和转换都在当前浏览器内完成。</span>
+      <span>所有解析和转换都在当前浏览器内完成。 · <a href="https://github.com/azk78lun-collab/chatgpt-session-local-converter" target="_blank" rel="noreferrer">项目源码与更新</a></span>
       <span>请勿分享输入 Session 或转换后的 JSON。</span>
     </footer>
   </main>
@@ -497,4 +498,3 @@
   </script>
 </body>
 </html>
-
